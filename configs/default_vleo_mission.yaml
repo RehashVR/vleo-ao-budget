@@ -1,0 +1,23 @@
+# Baseline VLEO mission: 250 km, 3 years, Kapton H coating,
+# electric drag-makeup propulsion. Units are in the field names.
+orbit:
+  altitude_km: 250.0
+  solar_flux_f107_mean: 150.0
+  solar_flux_f107_amp: 50.0
+  solar_cycle_period_years: 11.0
+  mission_duration_years: 3.0
+  time_step_days: 1.0
+
+spacecraft:
+  dry_mass_kg: 12.0
+  propellant_mass_kg: 4.0
+  drag_coefficient: 2.2
+  frontal_area_m2: 0.1
+  coating_material: kapton_h
+  coating_thickness_um: 25.4
+
+propulsion:
+  specific_impulse_s: 1500.0
+  thrust_n: 0.002
+  thruster_efficiency: 0.35
+  max_power_w: 150.0
